@@ -1,5 +1,5 @@
 Published on February 2nd, 2009 at 10:39
-# Declare mixins, not war!
+# Declare mixins!
 
 _This is the fourth in a series posts. The previous items are:_
 
