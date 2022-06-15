@@ -5,7 +5,7 @@
 * [It provides a mixin mechanism](2008-12-19-it-provides-a-mixin-mechanism)
 * [What's a re-motion mixin, anyway?](2009-01-02-whats-a-re-motion-mixin-anyway)
 * [What can we do for you? (Features of re-motion mixins)](2009-01-14-what-can-we-do-for-you-features-of-re-motion-mixins)
-* [Declare mixins, not war!](2009-02-02-declare-mixins-not-war)
+* [Declare mixins!](2009-02-02-declare-mixins)
 * [May the Params be With you](2009-03-02-may-the-params-be-with-you)
 * [The Mixin-Based Composition Pattern](2012-03-16-re-mix-the-mixin-based-composition-pattern)
 * [Extension-Methods](Extension-Methods)
